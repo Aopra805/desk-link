@@ -1,0 +1,6 @@
+{
+  "name": "Relay App Download",
+  "description": "Simple one-page download site for the Relay Windows PC and Android app with install steps and automatic logo color theming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
